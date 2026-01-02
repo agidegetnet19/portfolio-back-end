@@ -4,7 +4,9 @@ const nodemailer = require("nodemailer");
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-app.use(cors());
+app.use(cors({
+    origin: "https://agide-portfolio-website.vercel.app"
+}));
 app.use(express.json());
 
 
